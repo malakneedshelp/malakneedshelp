@@ -22,7 +22,36 @@ Hello! I'm **Malak** — a fourth-year AI engineering student at **ENSIA** who t
 - **Computer vision & multimodal learning** — connecting text, audio, and visual signals.
 - **Careful experimentation** — reproducibility, solid baselines, and honest evaluations.
 
-### Selected Work
+### Software & Full-Stack Dev
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>CAAR — IT Support Platform</strong> <sub><em>(Internship · 23 working days)</em></sub><br />
+      Built with one teammate a 4-role web platform replacing email tickets, with a <strong>Groq AI</strong> fix-suggestion assistant, JWT + Google OAuth2 auth, and Docker/Nginx deployment.<br /><br />
+      <code>Django REST</code> · <code>PostgreSQL</code> · <code>React</code> · <code>Docker</code> · <code>Groq AI</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Navigui — Mobile App</strong> <sub><em>(Co-founder &amp; CEO · 2025–present)</em></sub><br />
+      Leading product architecture, UX, and cross-platform development for a multi-role mobile app connecting users through profiles and smart matching.<br /><br />
+      <code>Flutter</code> · <code>Dart</code> · <code>REST API</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Atidal Travel Agency Website</strong> <sub><em>(Freelance · 2025)</em></sub><br />
+      Built a responsive booking frontend with clean trip browsing and reservation workflows wired to backend REST APIs.<br /><br />
+      <code>React</code> · <code>JavaScript</code> · <code>REST API</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://malakneedshelp.github.io/">Interactive Portfolio</a></strong> <sub>(<a href="https://github.com/malakneedshelp/malakneedshelp.github.io">source</a>)</sub><br />
+      Trilingual (EN/FR/AR) site with a sliced Kintsugi skills plate, Three.js Nagomi koi pond Q&amp;A (Groq + Cloudflare Worker proxy), and sakura bonsai contact form.<br /><br />
+      <code>JavaScript</code> · <code>Three.js</code> · <code>Tailwind</code> · <code>Cloudflare Workers</code>
+    </td>
+  </tr>
+</table>
+
+### AI, Research & Systems
 
 <table width="100%">
   <tr>
@@ -33,20 +62,32 @@ Hello! I'm **Malak** — a fourth-year AI engineering student at **ENSIA** who t
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/malakneedshelp/phishing_email_detector">Phishing Email Detector</a></strong><br />
-      Random Forest phishing classifier reaching <strong>98.5% accuracy (0.979 F1)</strong> across 777 test emails, packaged with a Flask API and Gmail extension.<br /><br />
-      <code>Python</code> · <code>Flask</code> · <code>NLP</code> · <code>security</code>
+      Random Forest classifier (<strong>98.5% accuracy</strong>, <strong>0.979 F1</strong> on 777 test emails) shipped with a Flask API and live Gmail browser extension.<br /><br />
+      <code>Python</code> · <code>Flask</code> · <code>JavaScript</code> · <code>NLP</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://malakneedshelp.github.io/#lab-projects">AI Research &amp; Security Builds</a></strong><br />
-      <strong>Qantra</strong> (multimodal RAG chunk evaluation, HuggingFace dataset), <strong>VirusScope</strong> (98.4% static / 97.9% Cuckoo Sandbox detection), <strong>Darija LLM</strong> (WHO/UNODC-framed support), and <strong>Drone Routing</strong> (&lt;8% of optimal on 4,000+ GPS points).<br /><br />
-      <code>PyTorch</code> · <code>XGBoost</code> · <code>LSTM</code> · <code>HuggingFace</code>
+      <strong>VirusScope — Malware Detection Pipeline</strong><br />
+      Curated a malware/benign binary dataset (HuggingFace) and built a local detection pipeline: <strong>98.4% static</strong> &amp; <strong>97.9% Cuckoo Sandbox</strong> accuracy.<br /><br />
+      <code>PyTorch</code> · <code>XGBoost</code> · <code>LSTM</code> · <code>Cuckoo Sandbox</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://malakneedshelp.github.io/">Portfolio &amp; Shipped Products</a></strong><br />
-      Interactive portfolio with a Kintsugi skills plate, Nagomi koi pond Q&amp;A, and sakura bonsai — alongside my <strong>CAAR</strong> IT support platform (Groq AI, shipped in 23 days) and <strong>Navigui</strong> (Co-founder &amp; CEO, Flutter).<br /><br />
-      <code>Django REST</code> · <code>React</code> · <code>Flutter</code> · <code>Docker</code>
+      <strong>Qantra &amp; Darija LLM Assistant</strong><br />
+      <strong>Qantra</strong>: multimodal RAG chunk evaluation via data mining (HuggingFace dataset). <strong>Darija LLM</strong>: WHO/UNODC-framed Algerian-dialect addiction support assistant with safety guardrails.<br /><br />
+      <code>NLP</code> · <code>LLMs</code> · <code>Data Mining</code> · <code>HuggingFace</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Drone Delivery Route Optimisation</strong><br />
+      Multi-drone routing under load, battery, and no-fly limits across <strong>4,000+ GPS points</strong> (MILP, Genetic Algorithm, Simulated Annealing) — within <strong>8% of optimal</strong>.<br /><br />
+      <code>Python</code> · <code>MILP</code> · <code>Optimisation</code> · <code>Geo Visualisation</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Network Anomaly Detection &amp; IntelliCanteen</strong><br />
+      <strong>Network Monitor</strong>: classifies 5 congestion types &amp; predicts traffic in a live <strong>Dash/Plotly</strong> dashboard. <strong>IntelliCanteen</strong>: 7-day attendance forecasting dashboard with confidence bands.<br /><br />
+      <code>PyTorch</code> · <code>XGBoost</code> · <code>Dash / Plotly</code> · <code>OMNeT++</code>
     </td>
   </tr>
 </table>
@@ -72,6 +113,7 @@ Hello! I'm **Malak** — a fourth-year AI engineering student at **ENSIA** who t
   <img src="https://img.shields.io/badge/Flutter-191a2b?style=flat-square&logo=flutter&logoColor=aacebf" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-191a2b?style=flat-square&logo=dart&logoColor=aacebf" alt="Dart" />
   <img src="https://img.shields.io/badge/React-191a2b?style=flat-square&logo=react&logoColor=f2ca50" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-191a2b?style=flat-square&logo=javascript&logoColor=f2ca50" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Django-191a2b?style=flat-square&logo=django&logoColor=aacebf" alt="Django" />
   <img src="https://img.shields.io/badge/Flask-191a2b?style=flat-square&logo=flask&logoColor=e1e0f9" alt="Flask" />
   <img src="https://img.shields.io/badge/PostgreSQL-191a2b?style=flat-square&logo=postgresql&logoColor=ffb7c5" alt="PostgreSQL" />
