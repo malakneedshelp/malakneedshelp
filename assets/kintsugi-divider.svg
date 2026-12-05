@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Kintsugi gold divider">
+  <defs>
+    <linearGradient id="divider-line" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#f2ca50" stop-opacity="0" />
+      <stop offset="22%" stop-color="#d4af37" stop-opacity="0.48" />
+      <stop offset="47%" stop-color="#f2ca50" stop-opacity="0.88" />
+      <stop offset="53%" stop-color="#f2ca50" stop-opacity="0.88" />
+      <stop offset="78%" stop-color="#d4af37" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#f2ca50" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle Hairline Gold Seam -->
+  <path d="M 40 14 L 568 14 M 632 14 L 1160 14" stroke="url(#divider-line)" stroke-width="1.2" stroke-linecap="round" />
+
+  <!-- Small Kintsugi Accent Dots -->
+  <circle cx="576" cy="14" r="1.4" fill="#d4af37" fill-opacity="0.7" />
+  <circle cx="624" cy="14" r="1.4" fill="#d4af37" fill-opacity="0.7" />
+
+  <!-- Delicate 5-Petal Jasmine Flower at Center (600, 14) -->
+  <g transform="translate(600, 14)">
+    <ellipse cx="0" cy="-6" rx="2.3" ry="4.5" fill="#ffe088" fill-opacity="0.92" />
+    <ellipse cx="0" cy="-6" rx="2.3" ry="4.5" fill="#ffe088" fill-opacity="0.92" transform="rotate(72)" />
+    <ellipse cx="0" cy="-6" rx="2.3" ry="4.5" fill="#ffe088" fill-opacity="0.92" transform="rotate(144)" />
+    <ellipse cx="0" cy="-6" rx="2.3" ry="4.5" fill="#ffe088" fill-opacity="0.92" transform="rotate(216)" />
+    <ellipse cx="0" cy="-6" rx="2.3" ry="4.5" fill="#ffe088" fill-opacity="0.92" transform="rotate(288)" />
+    <circle cx="0" cy="0" r="2.2" fill="#ffb7c5" />
+  </g>
+</svg>

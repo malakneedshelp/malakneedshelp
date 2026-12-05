@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Malak Yasmine Mezigheche — AI Engineering Student at ENSIA</title>
+  <desc id="banner-desc">Midnight indigo Kintsugi header card with gold fracture seams, pond ripples, and floating petals.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0d1d" />
+      <stop offset="58%" stop-color="#141628" />
+      <stop offset="100%" stop-color="#191a2b" />
+    </linearGradient>
+    <radialGradient id="pond-glow" cx="82%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#aacebf" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#f2ca50" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0c0d1d" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sakura-aura" cx="88%" cy="22%" r="24%">
+      <stop offset="0%" stop-color="#ffb7c5" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0c0d1d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gold-seam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ca50" stop-opacity="0.15" />
+      <stop offset="45%" stop-color="#ffe088" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f2ca50" />
+      <stop offset="100%" stop-color="#aacebf" />
+    </linearGradient>
+    <filter id="gold-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="268" rx="20" ry="20" />
+    </clipPath>
+    <style>
+      .serif { font-family: 'Georgia', 'Times New Roman', serif; }
+      .sans  { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono  { font-family: 'Consolas', 'SFMono-Regular', monospace; }
+      @keyframes kintsugiShimmer {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes petalDriftA {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(-8px, 10px) rotate(9deg); }
+      }
+      @keyframes petalDriftB {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(7px, -9px) rotate(-8deg); }
+      }
+      @keyframes ripplePulse {
+        0%, 100% { opacity: 0.28; }
+        50% { opacity: 0.55; }
+      }
+      .seam-anim { animation: kintsugiShimmer 6s ease-in-out infinite; }
+      .petal-a { animation: petalDriftA 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .petal-b { animation: petalDriftB 8.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .ripple-anim { animation: ripplePulse 5.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .seam-anim, .petal-a, .petal-b, .ripple-anim { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="1198" height="268" rx="20" ry="20" fill="url(#bg-grad)" stroke="#f2ca50" stroke-opacity="0.32" stroke-width="1.2" />
+
+  <g clip-path="url(#card-clip)">
+    <!-- Soft Ambient Glows on the Right -->
+    <rect x="0" y="0" width="1200" height="270" fill="url(#pond-glow)" />
+    <rect x="0" y="0" width="1200" height="270" fill="url(#sakura-aura)" />
+
+    <!-- Subtle Concentric Pond Ripples (Lower Right, x >= 820) -->
+    <g class="ripple-anim" fill="none" stroke="#aacebf">
+      <ellipse cx="995" cy="196" rx="52" ry="18" stroke-opacity="0.38" stroke-width="1.1" />
+      <ellipse cx="995" cy="196" rx="96" ry="33" stroke-opacity="0.24" stroke-width="1" />
+      <ellipse cx="995" cy="196" rx="146" ry="50" stroke-opacity="0.14" stroke-width="0.9" />
+      <ellipse cx="995" cy="196" rx="198" ry="68" stroke-opacity="0.08" stroke-width="0.8" />
+    </g>
+
+    <!-- Kintsugi Ceramic Arc & Golden Fracture Seams (Right Side, x >= 760) -->
+    <g class="seam-anim" filter="url(#gold-glow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Faint ceramic plate silhouette -->
+      <circle cx="995" cy="135" r="108" stroke="#d0c5af" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="4 6" />
+      <circle cx="995" cy="135" r="82" stroke="#f2ca50" stroke-opacity="0.12" stroke-width="0.9" />
+
+      <!-- Primary golden kintsugi veins -->
+      <path d="M 855 18 C 888 54, 902 82, 932 108 C 958 130, 995 135, 1028 158 C 1068 186, 1105 224, 1158 254"
+            stroke="url(#gold-seam)" stroke-width="2.1" />
+      <path d="M 1112 22 C 1072 58, 1044 92, 995 135 C 950 174, 916 202, 862 246"
+            stroke="url(#gold-seam)" stroke-width="1.7" />
+      <path d="M 932 108 C 892 126, 845 142, 792 152"
+            stroke="#f2ca50" stroke-opacity="0.55" stroke-width="1.2" />
+      <path d="M 1028 158 C 1076 146, 1126 132, 1178 112"
+            stroke="#ffe088" stroke-opacity="0.5" stroke-width="1.1" />
+
+      <!-- Gold node joints -->
+      <circle cx="995" cy="135" r="3.4" fill="#ffe088" fill-opacity="0.92" />
+      <circle cx="932" cy="108" r="2.2" fill="#f2ca50" fill-opacity="0.82" />
+      <circle cx="1028" cy="158" r="2.2" fill="#f2ca50" fill-opacity="0.82" />
+    </g>
+
+    <!-- Delicate Floating Jasmine & Sakura Petals (Right Side) -->
+    <g>
+      <path class="petal-a" d="M 870 72 C 864 62, 876 54, 882 65 C 885 71, 877 78, 870 72 Z" fill="#ffb7c5" fill-opacity="0.85" />
+      <path class="petal-b" d="M 1124 64 C 1119 55, 1131 48, 1136 58 C 1139 64, 1131 70, 1124 64 Z" fill="#ffe088" fill-opacity="0.8" />
+      <path class="petal-a" d="M 918 192 C 912 183, 924 176, 929 186 C 932 191, 924 198, 918 192 Z" fill="#e1e0f9" fill-opacity="0.72" />
+      <path class="petal-b" d="M 1078 214 C 1072 204, 1085 198, 1090 208 C 1093 214, 1084 220, 1078 214 Z" fill="#ffb7c5" fill-opacity="0.78" />
+      <path class="petal-a" d="M 1146 168 C 1141 160, 1152 154, 1156 163 C 1158 168, 1151 173, 1146 168 Z" fill="#aacebf" fill-opacity="0.75" />
+      <path class="petal-b" d="M 812 208 C 807 200, 818 195, 822 203 C 824 208, 817 213, 812 208 Z" fill="#ffe088" fill-opacity="0.65" />
+    </g>
+
+    <!-- Subtle Top Gold Hairline Accent -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-line)" opacity="0.65" />
+  </g>
+
+  <!-- Left-Aligned Typography (x=64, well clear of right-side art) -->
+  <g>
+    <!-- Pill Badge -->
+    <rect x="64" y="34" width="328" height="26" rx="13" fill="#191a2b" stroke="#f2ca50" stroke-opacity="0.38" stroke-width="1" />
+    <circle cx="80" cy="47" r="3" fill="#f2ca50" />
+    <text x="92" y="51" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#f2ca50">AI ENGINEERING · ENSIA · ALGERIA</text>
+
+    <!-- Main Name -->
+    <text x="64" y="118" class="serif" font-size="44" font-weight="700" fill="#e1e0f9" letter-spacing="-0.4">Malak Yasmine Mezigheche</text>
+
+    <!-- Gold-Sage Hairline -->
+    <rect x="64" y="136" width="76" height="2.5" rx="1.25" fill="url(#accent-line)" />
+
+    <!-- Tagline -->
+    <text x="64" y="172" class="sans" font-size="18" fill="#d0c5af">Following curious questions down the rabbit hole —</text>
+    <text x="64" y="199" class="sans" font-size="18" fill="#d0c5af">from bioacoustics &amp; ML to real-world systems.</text>
+
+    <!-- Availability Status -->
+    <circle cx="70" cy="234" r="4" fill="#aacebf" />
+    <text x="84" y="238" class="mono" font-size="12.5" fill="#aacebf">Open to AI &amp; software engineering internships</text>
+  </g>
+</svg>
